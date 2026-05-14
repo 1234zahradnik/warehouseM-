@@ -1,0 +1,192 @@
+{
+  "_about": "Seed data: 4 aisles x 8 pallet positions x 2 sides (A,B) = 64 floor positions. Address format ZONE-AISLE-POSITION-SIDE. Aisles 01-03 are drum storage, aisle 04 is pallet goods (pallets, rings, slipsheets, stretch wrap).",
+
+  "locations": {
+    "A-01-01-A": { "zone": "A", "aisle": "01", "rack": "01", "bin": "A", "label": "Aisle 01 / Pos 1A", "type": "pallet" },
+    "A-01-01-B": { "zone": "A", "aisle": "01", "rack": "01", "bin": "B", "label": "Aisle 01 / Pos 1B", "type": "pallet" },
+    "A-01-02-A": { "zone": "A", "aisle": "01", "rack": "02", "bin": "A", "label": "Aisle 01 / Pos 2A", "type": "pallet" },
+    "A-01-02-B": { "zone": "A", "aisle": "01", "rack": "02", "bin": "B", "label": "Aisle 01 / Pos 2B", "type": "pallet" },
+    "A-01-03-A": { "zone": "A", "aisle": "01", "rack": "03", "bin": "A", "label": "Aisle 01 / Pos 3A", "type": "pallet" },
+    "A-01-03-B": { "zone": "A", "aisle": "01", "rack": "03", "bin": "B", "label": "Aisle 01 / Pos 3B", "type": "pallet" },
+    "A-01-04-A": { "zone": "A", "aisle": "01", "rack": "04", "bin": "A", "label": "Aisle 01 / Pos 4A", "type": "pallet" },
+    "A-01-04-B": { "zone": "A", "aisle": "01", "rack": "04", "bin": "B", "label": "Aisle 01 / Pos 4B", "type": "pallet" },
+    "A-01-05-A": { "zone": "A", "aisle": "01", "rack": "05", "bin": "A", "label": "Aisle 01 / Pos 5A", "type": "pallet" },
+    "A-01-05-B": { "zone": "A", "aisle": "01", "rack": "05", "bin": "B", "label": "Aisle 01 / Pos 5B", "type": "pallet" },
+    "A-01-06-A": { "zone": "A", "aisle": "01", "rack": "06", "bin": "A", "label": "Aisle 01 / Pos 6A", "type": "pallet" },
+    "A-01-06-B": { "zone": "A", "aisle": "01", "rack": "06", "bin": "B", "label": "Aisle 01 / Pos 6B", "type": "pallet" },
+    "A-01-07-A": { "zone": "A", "aisle": "01", "rack": "07", "bin": "A", "label": "Aisle 01 / Pos 7A", "type": "pallet" },
+    "A-01-07-B": { "zone": "A", "aisle": "01", "rack": "07", "bin": "B", "label": "Aisle 01 / Pos 7B", "type": "pallet" },
+    "A-01-08-A": { "zone": "A", "aisle": "01", "rack": "08", "bin": "A", "label": "Aisle 01 / Pos 8A", "type": "pallet" },
+    "A-01-08-B": { "zone": "A", "aisle": "01", "rack": "08", "bin": "B", "label": "Aisle 01 / Pos 8B", "type": "pallet" },
+
+    "A-02-01-A": { "zone": "A", "aisle": "02", "rack": "01", "bin": "A", "label": "Aisle 02 / Pos 1A", "type": "pallet" },
+    "A-02-01-B": { "zone": "A", "aisle": "02", "rack": "01", "bin": "B", "label": "Aisle 02 / Pos 1B", "type": "pallet" },
+    "A-02-02-A": { "zone": "A", "aisle": "02", "rack": "02", "bin": "A", "label": "Aisle 02 / Pos 2A", "type": "pallet" },
+    "A-02-02-B": { "zone": "A", "aisle": "02", "rack": "02", "bin": "B", "label": "Aisle 02 / Pos 2B", "type": "pallet" },
+    "A-02-03-A": { "zone": "A", "aisle": "02", "rack": "03", "bin": "A", "label": "Aisle 02 / Pos 3A", "type": "pallet" },
+    "A-02-03-B": { "zone": "A", "aisle": "02", "rack": "03", "bin": "B", "label": "Aisle 02 / Pos 3B", "type": "pallet" },
+    "A-02-04-A": { "zone": "A", "aisle": "02", "rack": "04", "bin": "A", "label": "Aisle 02 / Pos 4A", "type": "pallet" },
+    "A-02-04-B": { "zone": "A", "aisle": "02", "rack": "04", "bin": "B", "label": "Aisle 02 / Pos 4B", "type": "pallet" },
+    "A-02-05-A": { "zone": "A", "aisle": "02", "rack": "05", "bin": "A", "label": "Aisle 02 / Pos 5A", "type": "pallet" },
+    "A-02-05-B": { "zone": "A", "aisle": "02", "rack": "05", "bin": "B", "label": "Aisle 02 / Pos 5B", "type": "pallet" },
+    "A-02-06-A": { "zone": "A", "aisle": "02", "rack": "06", "bin": "A", "label": "Aisle 02 / Pos 6A", "type": "pallet" },
+    "A-02-06-B": { "zone": "A", "aisle": "02", "rack": "06", "bin": "B", "label": "Aisle 02 / Pos 6B", "type": "pallet" },
+    "A-02-07-A": { "zone": "A", "aisle": "02", "rack": "07", "bin": "A", "label": "Aisle 02 / Pos 7A", "type": "pallet" },
+    "A-02-07-B": { "zone": "A", "aisle": "02", "rack": "07", "bin": "B", "label": "Aisle 02 / Pos 7B", "type": "pallet" },
+    "A-02-08-A": { "zone": "A", "aisle": "02", "rack": "08", "bin": "A", "label": "Aisle 02 / Pos 8A", "type": "pallet" },
+    "A-02-08-B": { "zone": "A", "aisle": "02", "rack": "08", "bin": "B", "label": "Aisle 02 / Pos 8B", "type": "pallet" },
+
+    "A-03-01-A": { "zone": "A", "aisle": "03", "rack": "01", "bin": "A", "label": "Aisle 03 / Pos 1A", "type": "pallet" },
+    "A-03-01-B": { "zone": "A", "aisle": "03", "rack": "01", "bin": "B", "label": "Aisle 03 / Pos 1B", "type": "pallet" },
+    "A-03-02-A": { "zone": "A", "aisle": "03", "rack": "02", "bin": "A", "label": "Aisle 03 / Pos 2A", "type": "pallet" },
+    "A-03-02-B": { "zone": "A", "aisle": "03", "rack": "02", "bin": "B", "label": "Aisle 03 / Pos 2B", "type": "pallet" },
+    "A-03-03-A": { "zone": "A", "aisle": "03", "rack": "03", "bin": "A", "label": "Aisle 03 / Pos 3A", "type": "pallet" },
+    "A-03-03-B": { "zone": "A", "aisle": "03", "rack": "03", "bin": "B", "label": "Aisle 03 / Pos 3B", "type": "pallet" },
+    "A-03-04-A": { "zone": "A", "aisle": "03", "rack": "04", "bin": "A", "label": "Aisle 03 / Pos 4A", "type": "pallet" },
+    "A-03-04-B": { "zone": "A", "aisle": "03", "rack": "04", "bin": "B", "label": "Aisle 03 / Pos 4B", "type": "pallet" },
+    "A-03-05-A": { "zone": "A", "aisle": "03", "rack": "05", "bin": "A", "label": "Aisle 03 / Pos 5A", "type": "pallet" },
+    "A-03-05-B": { "zone": "A", "aisle": "03", "rack": "05", "bin": "B", "label": "Aisle 03 / Pos 5B", "type": "pallet" },
+    "A-03-06-A": { "zone": "A", "aisle": "03", "rack": "06", "bin": "A", "label": "Aisle 03 / Pos 6A", "type": "pallet" },
+    "A-03-06-B": { "zone": "A", "aisle": "03", "rack": "06", "bin": "B", "label": "Aisle 03 / Pos 6B", "type": "pallet" },
+    "A-03-07-A": { "zone": "A", "aisle": "03", "rack": "07", "bin": "A", "label": "Aisle 03 / Pos 7A", "type": "pallet" },
+    "A-03-07-B": { "zone": "A", "aisle": "03", "rack": "07", "bin": "B", "label": "Aisle 03 / Pos 7B", "type": "pallet" },
+    "A-03-08-A": { "zone": "A", "aisle": "03", "rack": "08", "bin": "A", "label": "Aisle 03 / Pos 8A", "type": "pallet" },
+    "A-03-08-B": { "zone": "A", "aisle": "03", "rack": "08", "bin": "B", "label": "Aisle 03 / Pos 8B", "type": "pallet" },
+
+    "A-04-01-A": { "zone": "A", "aisle": "04", "rack": "01", "bin": "A", "label": "Aisle 04 / Pos 1A", "type": "pallet" },
+    "A-04-01-B": { "zone": "A", "aisle": "04", "rack": "01", "bin": "B", "label": "Aisle 04 / Pos 1B", "type": "pallet" },
+    "A-04-02-A": { "zone": "A", "aisle": "04", "rack": "02", "bin": "A", "label": "Aisle 04 / Pos 2A", "type": "pallet" },
+    "A-04-02-B": { "zone": "A", "aisle": "04", "rack": "02", "bin": "B", "label": "Aisle 04 / Pos 2B", "type": "pallet" },
+    "A-04-03-A": { "zone": "A", "aisle": "04", "rack": "03", "bin": "A", "label": "Aisle 04 / Pos 3A", "type": "pallet" },
+    "A-04-03-B": { "zone": "A", "aisle": "04", "rack": "03", "bin": "B", "label": "Aisle 04 / Pos 3B", "type": "pallet" },
+    "A-04-04-A": { "zone": "A", "aisle": "04", "rack": "04", "bin": "A", "label": "Aisle 04 / Pos 4A", "type": "pallet" },
+    "A-04-04-B": { "zone": "A", "aisle": "04", "rack": "04", "bin": "B", "label": "Aisle 04 / Pos 4B", "type": "pallet" },
+    "A-04-05-A": { "zone": "A", "aisle": "04", "rack": "05", "bin": "A", "label": "Aisle 04 / Pos 5A", "type": "pallet" },
+    "A-04-05-B": { "zone": "A", "aisle": "04", "rack": "05", "bin": "B", "label": "Aisle 04 / Pos 5B", "type": "pallet" },
+    "A-04-06-A": { "zone": "A", "aisle": "04", "rack": "06", "bin": "A", "label": "Aisle 04 / Pos 6A", "type": "pallet" },
+    "A-04-06-B": { "zone": "A", "aisle": "04", "rack": "06", "bin": "B", "label": "Aisle 04 / Pos 6B", "type": "pallet" },
+    "A-04-07-A": { "zone": "A", "aisle": "04", "rack": "07", "bin": "A", "label": "Aisle 04 / Pos 7A", "type": "pallet" },
+    "A-04-07-B": { "zone": "A", "aisle": "04", "rack": "07", "bin": "B", "label": "Aisle 04 / Pos 7B", "type": "pallet" },
+    "A-04-08-A": { "zone": "A", "aisle": "04", "rack": "08", "bin": "A", "label": "Aisle 04 / Pos 8A", "type": "pallet" },
+    "A-04-08-B": { "zone": "A", "aisle": "04", "rack": "08", "bin": "B", "label": "Aisle 04 / Pos 8B", "type": "pallet" }
+  },
+
+  "items": {
+    "drum_blue_55": {
+      "name": "Drum, Blue, 55 gal",
+      "part_number": "DRM-BLU-55",
+      "category": "Drums",
+      "unit": "drum",
+      "min_qty": 4, "max_qty": 8,
+      "vendor": "", "notes": "Steel, closed-head",
+      "tracking_mode": "count"
+    },
+    "drum_blue_30": {
+      "name": "Drum, Blue, 30 gal",
+      "part_number": "DRM-BLU-30",
+      "category": "Drums",
+      "unit": "drum",
+      "min_qty": 4, "max_qty": 12,
+      "vendor": "", "notes": "",
+      "tracking_mode": "count"
+    },
+    "drum_white_55": {
+      "name": "Drum, White, 55 gal",
+      "part_number": "DRM-WHT-55",
+      "category": "Drums",
+      "unit": "drum",
+      "min_qty": 4, "max_qty": 8,
+      "vendor": "", "notes": "Plastic, open-head",
+      "tracking_mode": "count"
+    },
+    "drum_white_30": {
+      "name": "Drum, White, 30 gal",
+      "part_number": "DRM-WHT-30",
+      "category": "Drums",
+      "unit": "drum",
+      "min_qty": 4, "max_qty": 12,
+      "vendor": "", "notes": "",
+      "tracking_mode": "count"
+    },
+    "drum_ring": {
+      "name": "Drum Ring / Clamp",
+      "part_number": "DRM-RING",
+      "category": "Drum Accessories",
+      "unit": "each",
+      "min_qty": 20, "max_qty": 100,
+      "vendor": "", "notes": "Lever-lock ring for open-head drums",
+      "tracking_mode": "count"
+    },
+    "slipsheet": {
+      "name": "Slipsheet, Plastic",
+      "part_number": "SLP-PLAS",
+      "category": "Pallet Goods",
+      "unit": "sheet",
+      "min_qty": 50, "max_qty": 250,
+      "vendor": "", "notes": "",
+      "tracking_mode": "count"
+    },
+    "pallet_wood": {
+      "name": "Pallet, Wood 48x40",
+      "part_number": "PLT-WD-4840",
+      "category": "Pallet Goods",
+      "unit": "pallet",
+      "min_qty": 10, "max_qty": 60,
+      "vendor": "", "notes": "GMA standard",
+      "tracking_mode": "count"
+    },
+    "stretch_wrap": {
+      "name": "Stretch Wrap, 18\" Roll",
+      "part_number": "WRAP-18",
+      "category": "Pallet Goods",
+      "unit": "roll",
+      "min_qty": 6, "max_qty": 24,
+      "vendor": "", "notes": "",
+      "tracking_mode": "count"
+    }
+  },
+
+  "inventory": {
+    "A-01-01-A": { "item_id": "drum_blue_55",  "qty": 6,  "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-01-01-B": { "item_id": "drum_blue_55",  "qty": 5,  "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-01-02-A": { "item_id": "drum_blue_55",  "qty": 4,  "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-01-02-B": { "item_id": "drum_blue_55",  "qty": 2,  "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-01-03-A": { "item_id": "drum_blue_30",  "qty": 8,  "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-01-03-B": { "item_id": "drum_blue_30",  "qty": 0,  "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+
+    "A-02-01-A": { "item_id": "drum_white_55", "qty": 6,  "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-02-01-B": { "item_id": "drum_white_55", "qty": 5,  "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-02-02-A": { "item_id": "drum_white_30", "qty": 12, "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-02-02-B": { "item_id": "drum_white_30", "qty": 3,  "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-02-03-A": { "item_id": "drum_white_30", "qty": 10, "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+
+    "A-03-01-A": { "item_id": "drum_blue_30",  "qty": 12, "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-03-01-B": { "item_id": "drum_blue_30",  "qty": 11, "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-03-02-A": { "item_id": "drum_white_30", "qty": 12, "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-03-02-B": { "item_id": "drum_white_30", "qty": 2,  "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+
+    "A-04-01-A": { "item_id": "pallet_wood",   "qty": 40, "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-04-01-B": { "item_id": "pallet_wood",   "qty": 22, "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-04-02-A": { "item_id": "drum_ring",     "qty": 65, "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-04-02-B": { "item_id": "drum_ring",     "qty": 12, "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-04-03-A": { "item_id": "slipsheet",     "qty": 180,"tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" },
+    "A-04-03-B": { "item_id": "stretch_wrap",  "qty": 14, "tracking_mode": "count", "last_updated": "2026-05-13T10:00:00", "last_updated_by": "miles" }
+  },
+
+  "transactions": {
+    "txn_seed": {
+      "location_id": "A-01-01-A",
+      "item_id": "drum_blue_55",
+      "action": "seed",
+      "qty_change": 6,
+      "qty_after": 6,
+      "timestamp": "2026-05-13T10:00:00",
+      "user": "miles",
+      "note": "initial seed"
+    }
+  },
+
+  "users": {
+    "miles": { "name": "Miles", "role": "admin" }
+  }
+}
