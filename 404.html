@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>WAREHOUSE</title>
+    <script>
+      // GitHub Pages SPA fallback. Rewrite the path into a hash so the SPA boots,
+      // then the SPA reads it back and replaces the URL with a real path again.
+      // Without this, deep links like /warehouse/bin?id=X return a 404.
+      (function () {
+        var l = window.location;
+        var repo = '/warehouseM-';
+        var path = l.pathname.startsWith(repo) ? l.pathname.slice(repo.length) : l.pathname;
+        l.replace(
+          l.protocol + '//' + l.host + repo + '/?p=' +
+          encodeURIComponent(path) +
+          (l.search ? '&q=' + encodeURIComponent(l.search.slice(1)) : '') +
+          l.hash
+        );
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
